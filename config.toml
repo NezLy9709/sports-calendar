@@ -15,7 +15,7 @@ always_teams = ["WSH", "MIN"]
 include_preseason = false
 
 [f1]
-enabled = true
+enabled = false
 # Доступно: race, qualifying, sprint, sprint_qualifying (тренировки не включены)
 sessions = ["race", "qualifying", "sprint", "sprint_qualifying"]
 
